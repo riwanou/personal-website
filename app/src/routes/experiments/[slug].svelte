@@ -20,6 +20,10 @@
 </ThreejsScene>
 
 <style lang="postcss">
+	:global(html) {
+		@apply bg-slate-900;
+	}
+
 	#link {
 		@apply p-4 text-center text-xl;
 		@apply pointer-events-auto transition-transform active:-translate-y-1;
